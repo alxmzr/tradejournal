@@ -1,0 +1,26 @@
+# Core
+sqlalchemy>=2.0
+python-dotenv>=1.0
+
+# Web dashboard
+streamlit>=1.35
+pandas>=2.0
+plotly>=5.20
+numpy>=1.26
+
+# Chart data — реальные котировки (рекомендуется)
+yfinance>=0.2.40
+
+# Telegram bot
+python-telegram-bot>=20.0
+
+# Chart data — опционально (TradingView)
+# tvdatafeed>=0.3.1
+
+# Cloud backup — опционально (Этап 5)
+# google-api-python-client>=2.0
+# google-auth-httplib2>=0.2
+# google-auth-oauthlib>=1.0
+
+# AI — опционально (Этап 5)
+# openai>=1.0
